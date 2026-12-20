@@ -1,0 +1,176 @@
+S1  row beats column (%)
+        gunner sniper roman  ninja  flame  grenad archer 
+gunner      -     79      0      4     99     56     28    
+sniper     21      -    100     45     99     53     81    
+roman     100      0      -     99      0     24     92    
+ninja      96     55      1      -      0    100     71    
+flame       1      1    100    100      -      0      0    
+grenadier  44     48     76      0    100      -     49    
+archer     72     19      8     29    100     51      -    
+
+S2  row beats column (%)
+        gunner sniper roman  ninja  flame  grenad archer 
+gunner      -    100      0      5     93     51     97    
+sniper      0      -     95     19     58      2     41    
+roman     100      5      -    100      0     19    100    
+ninja      95     81      0      -      0    100     94    
+flame       7     42    100    100      -      1     29    
+grenadier  49     98     81      0     99      -     87    
+archer      3     59      0      6     71     13      -    
+
+S3  row beats column (%)
+        gunner sniper roman  ninja  flame  grenad archer 
+gunner      -    100      0      0      0     83    100    
+sniper      0      -     50      0      0      8      0    
+roman     100     50      -     99      2     70    100    
+ninja     100    100      1      -      1    100    100    
+flame     100    100     98     99      -     84    100    
+grenadier  18     92     30      0     16      -     62    
+archer      0    100      0      0      0     38      -    
+
+S4  row beats column (%)
+        gunner sniper roman  ninja  flame  grenad archer 
+gunner      -     91      7     14     87     54     48    
+sniper      9      -     65     18     75      8     38    
+roman      94     35      -     93     13     39     73    
+ninja      86     82      7      -      6    100     69    
+flame      13     25     87     94      -      0     12    
+grenadier  46     92     61      0    100      -     37    
+archer     52     62     27     31     88     63      -    
+
+S5  row beats column (%)
+        gunner sniper roman  ninja  flame  grenad archer 
+gunner      -      9      0     15    100     44     19    
+sniper     91      -    100     28    100     99     97    
+roman     100      0      -    100      4     27     76    
+ninja      85     72      0      -      1    100     59    
+flame       0      0     96     99      -      0      0    
+grenadier  56      2     73      0    100      -     51    
+archer     81      3     24     41    100     49      -    
+
+S6  row beats column (%)
+        gunner sniper roman  ninja  flame  grenad archer 
+gunner      -     85      1     27    100     52     44    
+sniper     15      -    100     58    100     31     76    
+roman      99      0      -    100      0      0     43    
+ninja      73     42      0      -      0    100     59    
+flame       0      0    100    100      -      0      0    
+grenadier  49     69    100      0    100      -     60    
+archer     56     24     57     41    100     40      -    
+
+Overall average win rate across S1-S6:
+  gunner     47.0%
+  sniper     49.4%
+  roman      54.3%
+  ninja      56.6%
+  flame      46.9%
+  grenadier  54.0%
+  archer     41.8%
+
+Rank per scenario (best -> worst):
+  S1: sniper 66, ninja 54, grenadier 53, roman 53, archer 46, gunner 44, flame 34
+  S2: grenadier 69, ninja 62, gunner 58, roman 54, flame 46, sniper 36, archer 25
+  S3: flame 97, roman 70, ninja 67, gunner 47, grenadier 36, archer 23, sniper 10
+  S4: ninja 58, roman 58, grenadier 56, archer 54, gunner 50, flame 39, sniper 35
+  S5: sniper 86, ninja 53, roman 51, archer 50, grenadier 47, flame 33, gunner 31
+  S6: sniper 63, grenadier 63, archer 53, gunner 51, ninja 46, roman 40, flame 33
+Top-2 counts: {"gunner":0,"sniper":3,"roman":2,"ninja":4,"flame":1,"grenadier":2,"archer":0}
+Bottom-2 counts: {"gunner":2,"sniper":3,"roman":1,"ninja":0,"flame":4,"grenadier":0,"archer":2}
+
+(a) pair expectations: FAIL  (57 cells outside target ±3pp, 80 above 85%)
+     S1 gunner v sniper: 79% (target 22-38)
+     S1 gunner v roman: 0% (target 54-62)
+     S1 gunner v ninja: 4% (target 54-62)
+     S1 gunner v flame: 99% (target 62-78)
+     S1 gunner v grenadier: 56% (target 38-46)
+     S1 gunner v archer: 28% (target 46-54)
+     S1 sniper v roman: 100% (target 62-78)
+     S1 sniper v ninja: 45% (target 54-62)
+     S1 sniper v flame: 99% (target 62-78)
+     S1 sniper v archer: 81% (target 54-62)
+     S1 roman v ninja: 99% (target 54-62)
+     S1 roman v flame: 0% (target 38-46)
+     S1 roman v archer: 92% (target 38-46)
+     S1 ninja v flame: 0% (target 38-46)
+     S1 ninja v grenadier: 100% (target 46-54)
+     S1 ninja v archer: 71% (target 46-54)
+     S1 flame v grenadier: 0% (target 22-38)
+     S1 flame v archer: 0% (target 22-38)
+     S1 grenadier v archer: 49% (target 38-46)
+     S3 gunner v sniper: 100% (target 62-78)
+     S3 gunner v roman: 0% (target 22-38)
+     S3 gunner v ninja: 0% (target 46-54)
+     S3 gunner v flame: 0% (target 22-38)
+     S3 gunner v grenadier: 83% (target 62-78)
+     S3 gunner v archer: 100% (target 54-62)
+     S3 sniper v roman: 50% (target 22-38)
+     S3 sniper v ninja: 0% (target 22-38)
+     S3 sniper v flame: 0% (target 22-38)
+     S3 sniper v grenadier: 8% (target 46-54)
+     S3 sniper v archer: 0% (target 38-46)
+     S3 roman v ninja: 99% (target 54-62)
+     S3 roman v flame: 2% (target 38-46)
+     S3 roman v archer: 100% (target 62-78)
+     S3 ninja v flame: 1% (target 46-54)
+     S3 ninja v grenadier: 100% (target 62-78)
+     S3 ninja v archer: 100% (target 54-62)
+     S3 flame v grenadier: 84% (target 62-78)
+     S3 flame v archer: 100% (target 62-78)
+     S3 grenadier v archer: 62% (target 38-46)
+     S4 gunner v sniper: 91% (target 46-54)
+     S4 gunner v roman: 7% (target 46-54)
+     S4 gunner v ninja: 14% (target 46-54)
+     S4 gunner v flame: 87% (target 38-46)
+     S4 gunner v grenadier: 54% (target 38-46)
+     S4 sniper v roman: 65% (target 38-46)
+     S4 sniper v ninja: 18% (target 38-46)
+     S4 sniper v flame: 75% (target 54-62)
+     S4 sniper v grenadier: 8% (target 38-46)
+     S4 roman v ninja: 93% (target 38-46)
+     S4 roman v flame: 13% (target 54-62)
+     S4 roman v archer: 73% (target 54-62)
+     S4 ninja v flame: 6% (target 54-62)
+     S4 ninja v grenadier: 100% (target 54-62)
+     S4 ninja v archer: 69% (target 46-54)
+     S4 flame v grenadier: 0% (target 46-54)
+     S4 flame v archer: 12% (target 54-62)
+     S4 grenadier v archer: 37% (target 54-62)
+   >85%: S1 gunner v roman 0%; S1 gunner v ninja 4%; S1 gunner v flame 99%; S1 sniper v roman 100%; S1 sniper v flame 99%; S1 roman v ninja 99%; S1 roman v flame 0%; S1 roman v archer 92%; S1 ninja v flame 0%; S1 ninja v grenadier 100%; S1 flame v grenadier 0%; S1 flame v archer 0%; S3 gunner v sniper 100%; S3 gunner v roman 0%; S3 gunner v ninja 0%; S3 gunner v flame 0%; S3 gunner v archer 100%; S3 sniper v ninja 0%; S3 sniper v flame 0%; S3 sniper v grenadier 8%; S3 sniper v archer 0%; S3 roman v ninja 99%; S3 roman v flame 2%; S3 roman v archer 100%; S3 ninja v flame 1%; S3 ninja v grenadier 100%; S3 ninja v archer 100%; S3 flame v archer 100%; S4 gunner v sniper 91%; S4 gunner v roman 7%; S4 gunner v ninja 14%; S4 gunner v flame 87%; S4 sniper v grenadier 8%; S4 roman v ninja 93%; S4 roman v flame 13%; S4 ninja v flame 6%; S4 ninja v grenadier 100%; S4 flame v grenadier 0%; S4 flame v archer 12%; S2 gunner v sniper 100%; S2 gunner v roman 0%; S2 gunner v ninja 5%; S2 gunner v flame 93%; S2 gunner v archer 97%; S2 sniper v roman 95%; S2 sniper v grenadier 2%; S2 roman v ninja 100%; S2 roman v flame 0%; S2 roman v archer 100%; S2 ninja v flame 0%; S2 ninja v grenadier 100%; S2 ninja v archer 94%; S2 flame v grenadier 1%; S2 grenadier v archer 87%; S5 gunner v sniper 9%; S5 gunner v roman 0%; S5 gunner v ninja 15%; S5 gunner v flame 100%; S5 sniper v roman 100%; S5 sniper v flame 100%; S5 sniper v grenadier 99%; S5 sniper v archer 97%; S5 roman v ninja 100%; S5 roman v flame 4%; S5 ninja v flame 1%; S5 ninja v grenadier 100%; S5 flame v grenadier 0%; S5 flame v archer 0%; S6 gunner v sniper 85%; S6 gunner v roman 1%; S6 gunner v flame 100%; S6 sniper v roman 100%; S6 sniper v flame 100%; S6 roman v ninja 100%; S6 roman v flame 0%; S6 roman v grenadier 0%; S6 ninja v flame 0%; S6 ninja v grenadier 100%; S6 flame v grenadier 0%; S6 flame v archer 0%
+(b) overall 45-55%: FAIL
+(c) identity: FAIL
+(d) mixed beats mono >=52%: PASS
+     S8 mixed vs gunner: 100%
+     S8 mixed vs sniper: 85%
+     S8 mixed vs roman: 100%
+     S8 mixed vs ninja: 100%
+     S8 mixed vs flame: 100%
+     S8 mixed vs grenadier: 100%
+     S8 mixed vs archer: 100%
+     S9 mixed vs gunner: 100%
+     S9 mixed vs sniper: 87%
+     S9 mixed vs roman: 97%
+     S9 mixed vs ninja: 98%
+     S9 mixed vs flame: 100%
+     S9 mixed vs grenadier: 85%
+     S9 mixed vs archer: 97%
+(e) stance policies <=58%: FAIL
+     Always Attack vs Always Defence: 30%
+     Always Attack vs Attack→Regroup@low: 83%
+     Always Attack vs Reactive 10s: 45%
+     Always Attack vs Random: 70%
+     Always Defence vs Attack→Regroup@low: 77%
+     Always Defence vs Reactive 10s: 57%
+     Always Defence vs Random: 83%
+     Attack→Regroup@low vs Reactive 10s: 28%
+     Attack→Regroup@low vs Random: 58%
+     Reactive 10s vs Random: 57%
+(f) personality neutrality <=4pp: FAIL
+     gunner: 8.6pp
+     sniper: 11.3pp
+     roman: -11.3pp
+     ninja: -9.3pp
+     flame: 4.3pp
+     grenadier: -17.9pp
+     archer: 14.3pp
+(g) flag fairness: PASS  left side 52.5%, captures by type {}
+(h) congestion: PASS  100/100 Romans through a 60-wide gap in 40s, 9.9 re-paths/s
